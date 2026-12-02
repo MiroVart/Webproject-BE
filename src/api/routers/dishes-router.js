@@ -18,7 +18,7 @@ dishesRouter
   .get(getAllDishes)
   .post(
     authenticateToken,
-    upload.single('picture'),
+    upload.single('file'),
     createThumbnail,
     body('dish_name_en')
       .isLength({min: 5, max: 100})
