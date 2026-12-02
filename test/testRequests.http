@@ -140,7 +140,7 @@ Authorization: Bearer {{login.response.body.token}}
 }
 
 ### Delete dish
-DELETE {{apiUrl}}/dishes/16
+DELETE {{apiUrl}}/dishes/18
 Authorization: Bearer {{login.response.body.token}}
 
 ### Get orders
