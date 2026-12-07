@@ -17,6 +17,7 @@ app.listen(port, hostname, () => {
 });
 
 app.use(express.static('public'));
+app.use('/uploads', express.static('uploads'));
 //app.use('/public', express.static('public'));
 app.use(requestTime);
 // Parses incoming requests with JSON payloads
