@@ -38,13 +38,13 @@ INSERT INTO `wsk_dishes` (`dish_id`, `dish_name_en`, `dish_name_fi`, `type`, `we
 (12, 'Baked cod', 'Uunikala', 'main', 'thu', 6.20, 340, 30, 10, 2, 32, 3, 'fish', 'kala', 'baked_cod.jpg'),
 (13, 'Pizza margherita', 'Pizza margherita', 'main', 'fri', 4.95, 490, 70, 14, 7, 20, 4, 'eggs, milk', 'kananmuna, maito', 'pizza_margherita.jpg'),
 (14, 'Tofu stir-fry', 'Tofuwok', 'main', 'fri', 5.25, 370, 45, 11, 2, 22, 7, '-', '-', 'tofu_stir_fry.jpg'),
-(15, 'Apple pie', 'Omenapiirakka', 'main', 'fri', 2.50, 330, 52, 12, 6, 4, 3, '-', '-', 'apple_pie.jpg'),
-(16, 'Pancakes with jam', 'Lettuja ja hilloa', 'main', 'sat', 3.95, 370, 60, 10, 4, 10, 2, 'eggs, milk', 'kananmuna, maito', 'pancakes.jpg'),
+(15, 'Apple pie', 'Omenapiirakka', 'dessert', 'fri', 2.50, 330, 52, 12, 6, 4, 3, '-', '-', 'apple_pie.jpg'),
+(16, 'Pancakes with jam', 'Lettuja ja hilloa', 'dessert', 'sat', 3.95, 370, 60, 10, 4, 10, 2, 'eggs, milk', 'kananmuna, maito', 'pancakes.jpg'),
 (17, 'Burger', 'Hampurilainen', 'main', 'sat', 6.50, 510, 45, 24, 9, 28, 3, '-', '-', 'burger.jpg'),
 (18, 'Greek salad', 'Kreikkalainen salaatti', 'main', 'sat', 4.50, 220, 12, 16, 6, 8, 4, '-', '-', 'greek_salad.jpg'),
 (19, 'Roast chicken with potatoes', 'Uunikana ja perunat', 'main', 'sun', 6.50, 440, 40, 15, 4, 35, 4, '-', '-', 'roast_chicken.jpg'),
 (20, 'Mushroom soup', 'Sienikeitto', 'main', 'sun', 3.95, 210, 20, 12, 5, 6, 3, '-', '-', 'mushroom_soup.jpg'),
-(21, 'Chocolate cake', 'Suklaakakku', 'main', 'sun', 2.95, 360, 48, 16, 9, 5, 2, 'milk', 'maito', 'chocolate_cake.jpg');
+(21, 'Chocolate cake', 'Suklaakakku', 'dessert', 'sun', 2.95, 360, 48, 16, 9, 5, 2, 'milk', 'maito', 'chocolate_cake.jpg');
 
 CREATE TABLE `wsk_users` (
   `user_id` int(11) NOT NULL,
@@ -91,7 +91,7 @@ ALTER TABLE `wsk_orders`
   ADD PRIMARY KEY (`id`);
 
 ALTER TABLE `wsk_dishes`
-  MODIFY `dish_id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;
+  MODIFY `dish_id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=22;
 
 ALTER TABLE `wsk_users`
   MODIFY `user_id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
