@@ -99,6 +99,8 @@ dishesRouter
   .delete(authenticateToken, deleteDish)
   .put(
     authenticateToken,
+    upload.single('file'),
+    createThumbnail,
     body('dish_name_en')
       .isLength({min: 5, max: 100})
       .withMessage('Dish name (en) must be min 5 and max 100 characters long'),
