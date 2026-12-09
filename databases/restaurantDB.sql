@@ -29,7 +29,22 @@ INSERT INTO `wsk_dishes` (`dish_id`, `dish_name_en`, `dish_name_fi`, `type`, `we
 (3, 'Deviled eggs', 'Täytetyt kananmunat', 'starter', 'mon', 2.95, 250, 45, 10, 5, 20, 2, 'eggs', 'kananmuna', 'deviled_eggs.jpg'),
 (4, 'Cheese souffle', 'Juustokohokas', 'starter', 'tue', 2.95, 350, 45, 10, 5, 20, 2, 'eggs, milk', 'kananmuna, maito', 'cheese_souffle.jpg'),
 (5, 'Candy milkshake', 'Karkkipirtelö', 'dessert', 'mon', 1.95, 200, 45, 10, 5, 20, 0, 'milk', 'maito', 'candy_milkshake.jpg'),
-(6, 'Protein fluff', 'Proteiinivaahto', 'dessert', 'tue', 1.95, 330, 45, 10, 5, 20, 0, 'milk', 'maito', 'protein_fluff.jpg');
+(6, 'Protein fluff', 'Proteiinivaahto', 'dessert', 'tue', 1.95, 330, 45, 10, 5, 20, 0, 'milk', 'maito', 'protein_fluff.jpg'),
+(7, 'Salmon pasta', 'Lohipasta', 'main', 'wed', 5.95, 460, 55, 14, 4, 28, 4, 'fish', 'kala', 'salmon_pasta.jpg'),
+(8, 'Chicken curry', 'Kanacurry', 'main', 'wed', 5.50, 420, 48, 12, 5, 30, 5, '-', '-', 'chicken_curry.jpg'),
+(9, 'Vegetable lasagna', 'Kasvislasagne', 'main', 'wed', 4.95, 410, 50, 15, 7, 18, 6, '-', '-', 'vegetable_lasagna.jpg'),
+(10, 'Meatballs with mashed potatoes', 'Lihapullat ja perunamuusi', 'main', 'thu', 5.50, 470, 52, 18, 7, 24, 4, '-', '-', 'meatballs.jpg'),
+(11, 'Lentil soup', 'Linssikeitto', 'main', 'thu', 3.95, 270, 38, 6, 1, 16, 9, '-', '-', 'lentil_soup.jpg'),
+(12, 'Baked cod', 'Uunikala', 'main', 'thu', 6.20, 340, 30, 10, 2, 32, 3, 'fish', 'kala', 'baked_cod.jpg'),
+(13, 'Pizza margherita', 'Pizza margherita', 'main', 'fri', 4.95, 490, 70, 14, 7, 20, 4, 'eggs, milk', 'kananmuna, maito', 'pizza_margherita.jpg'),
+(14, 'Tofu stir-fry', 'Tofuwok', 'main', 'fri', 5.25, 370, 45, 11, 2, 22, 7, '-', '-', 'tofu_stir_fry.jpg'),
+(15, 'Apple pie', 'Omenapiirakka', 'main', 'fri', 2.50, 330, 52, 12, 6, 4, 3, '-', '-', 'apple_pie.jpg'),
+(16, 'Pancakes with jam', 'Lettuja ja hilloa', 'main', 'sat', 3.95, 370, 60, 10, 4, 10, 2, 'eggs, milk', 'kananmuna, maito', 'pancakes.jpg'),
+(17, 'Burger', 'Hampurilainen', 'main', 'sat', 6.50, 510, 45, 24, 9, 28, 3, '-', '-', 'burger.jpg'),
+(18, 'Greek salad', 'Kreikkalainen salaatti', 'main', 'sat', 4.50, 220, 12, 16, 6, 8, 4, '-', '-', 'greek_salad.jpg'),
+(19, 'Roast chicken with potatoes', 'Uunikana ja perunat', 'main', 'sun', 6.50, 440, 40, 15, 4, 35, 4, '-', '-', 'roast_chicken.jpg'),
+(20, 'Mushroom soup', 'Sienikeitto', 'main', 'sun', 3.95, 210, 20, 12, 5, 6, 3, '-', '-', 'mushroom_soup.jpg'),
+(21, 'Chocolate cake', 'Suklaakakku', 'main', 'sun', 2.95, 360, 48, 16, 9, 5, 2, 'milk', 'maito', 'chocolate_cake.jpg');
 
 CREATE TABLE `wsk_users` (
   `user_id` int(11) NOT NULL,
@@ -42,9 +57,9 @@ CREATE TABLE `wsk_users` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_general_ci;
 
 INSERT INTO `wsk_users` (`user_id`, `name`, `username`, `email`, `password`, `role`, `bonuscard_uses`) VALUES
-(1, 'Administrator', 'admin', 'admin@metropolia.fi', '$2b$10$9gOu.BJ9Ye3RVg5AL4/zDe1f/T9JoRAtTPXL./JCryKL.mOaTW97m', 'admin', 0), #retkijakkara, users-controller postuser saltOrRounds = 10
-(2, 'unregistered', 'unregistered', 'unregistered@metropolia.fi', '$2b$10$Z0gBhKO8AE.YsvKxvZkkhu7tgAJw4r6SP6Llgszil/gsk9Fpk4CQC', 'user', 0), #potkukelkka, users-controller postuser saltOrRounds = 10
-(3, 'Test User', 'johndoe', 'john@metropolia.fi', '$2b$10$rNm4G5.iQ5P9..rpsoGrOudMTKee3HLfks0LfPjqE5wzx8XVyrGsy', 'user', 0); #doedoedoe
+(1, 'Administrator', 'admin', 'admin@metropolia.fi', '$2a$10$5RzpyimIeuzNqW7G8seBiOzBiWBvrSWroDomxMa0HzU6K2ddSgixS', 'admin', 0),
+(2, 'unregistered', 'unregistered', 'unregistered@metropolia.fi', '$2a$10$5RzpyimIeuzNqW7G8seBiOzBiWBvrSWroDomxMa0HzU6K2ddSgixS', 'user', 0),
+(3, 'Test User', 'john', 'john@metropolia.fi', '$2a$10$5RzpyimIeuzNqW7G8seBiOzBiWBvrSWroDomxMa0HzU6K2ddSgixS', 'user', 0);
 
 CREATE TABLE `wsk_orders` (
   `id` int(11) NOT NULL,
@@ -67,6 +82,7 @@ INSERT INTO `wsk_orders` (`id`, `order_id`, `customer_id`, `dishes_id`, `dish_am
 
 ALTER TABLE `wsk_dishes`
   ADD PRIMARY KEY (`dish_id`);
+  #ADD KEY `owner` (`owner`);
 
 ALTER TABLE `wsk_users`
   ADD PRIMARY KEY (`user_id`);
@@ -88,6 +104,6 @@ ALTER TABLE `wsk_orders`
   ADD CONSTRAINT `fk_dish_id_dishes_id` FOREIGN KEY (`dishes_id`) REFERENCES `wsk_dishes` (`dish_id`);
 
 DROP USER IF EXISTS 'restaurantuser'@'localhost';
-CREATE USER 'restaurantuser'@'localhost' IDENTIFIED BY 'diippadaappa';
+CREATE USER 'restaurantuser'@'localhost' IDENTIFIED BY 'password';
 GRANT ALL PRIVILEGES ON `wskrestaurant`.* TO 'restaurantuser'@'localhost';
 FLUSH PRIVILEGES;
