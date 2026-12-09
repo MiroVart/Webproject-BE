@@ -75,10 +75,10 @@ const modifyOrder = async (id, order, loggedUser) => {
   let mainSql = 'UPDATE wsk_orders SET ? WHERE ';
   let params;
   if (loggedUser.role === 'admin') {
-    mainSql += `id = ?`;
+    mainSql += `order_id = ?`;
     params = [order, id];
   } else if (loggedUser.role === 'user') {
-    mainSql += `id = ? AND customer_id = ?`;
+    mainSql += `order_id = ? AND customer_id = ?`;
     params = [order, id, loggedUser.user_id];
   } else {
     return false;
