@@ -58,7 +58,7 @@ CREATE TABLE `wsk_users` (
 
 INSERT INTO `wsk_users` (`user_id`, `name`, `username`, `email`, `password`, `role`, `bonuscard_uses`) VALUES
 (1, 'Administrator', 'admin', 'admin@metropolia.fi', '$2b$10$9gOu.BJ9Ye3RVg5AL4/zDe1f/T9JoRAtTPXL./JCryKL.mOaTW97m', 'admin', 0), #retkijakkara, users-controller postuser saltOrRounds = 10
-(2, 'unregistered', 'unregistered', 'unregistered@metropolia.fi', '$2b$10$Z0gBhKO8AE.YsvKxvZkkhu7tgAJw4r6SP6Llgszil/gsk9Fpk4CQC', 'user', 0), 'user', 0), #potkukelkka, users-controller postuser saltOrRounds = 10
+(2, 'unregistered', 'unregistered', 'unregistered@metropolia.fi', '$2b$10$Z0gBhKO8AE.YsvKxvZkkhu7tgAJw4r6SP6Llgszil/gsk9Fpk4CQC', 'user', 0), #potkukelkka, users-controller postuser saltOrRounds = 10
 (3, 'Test User', 'john', 'john@metropolia.fi', '$2b$10$rNm4G5.iQ5P9..rpsoGrOudMTKee3HLfks0LfPjqE5wzx8XVyrGsy', 'user', 0); #doedoedoe
 
 CREATE TABLE `wsk_orders` (
