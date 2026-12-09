@@ -27,6 +27,11 @@ app.use(express.urlencoded({extended: true}));
 
 app.use('/api/v1', router);
 
+// Azure fix for unknown routes
+app.use((req, res) => {
+  res.redirect('/');
+});
+
 // Default for all routes not handled by routers above
 app.use(notFoundHandler);
 // Add error handler middleware as the last middleware in the chain
